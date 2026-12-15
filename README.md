@@ -16,15 +16,14 @@ I run incident command, design alerting that on-call can trust, and build infras
 
 ### Stack
 
+<img src="https://skillicons.dev/icons?i=kubernetes,terraform,ansible,aws,gcp,linux,docker,prometheus,grafana,elasticsearch,go,python,bash,ts,githubactions,jenkins,postgres,redis,kafka,mysql,nginx&perline=11" alt="Kubernetes, Terraform, Ansible, AWS, GCP, Linux, Docker, Prometheus, Grafana, Elasticsearch, Go, Python, Bash, TypeScript, GitHub Actions, Jenkins, PostgreSQL, Redis, Kafka, MySQL, Nginx" />
+
 | | |
 | --- | --- |
 | **Reliability** | Incident command · SLIs/SLOs · Alert design · Postmortems · Capacity planning · Chaos engineering |
-| **Cloud and infra** | Kubernetes · Terraform · Ansible · AWS · GCP · Linux · Docker |
-| **Observability** | Prometheus · Grafana · Loki · OpenTelemetry · ClickHouse · ELK |
-| **Languages** | Go · Python · Bash · SQL · TypeScript |
-| **CI/CD** | GitHub Actions · Argo CD · Jenkins · Canary releases · Feature flags |
-| **Data** | PostgreSQL · Redis · Kafka · MySQL |
-| **Networking** | Multi-CDN · DNS · BGP · Load balancing · Nginx · HTTP/3 (QUIC) |
+| **Observability** | OpenTelemetry · Loki · ClickHouse |
+| **Delivery** | Argo CD · Canary releases · Feature flags |
+| **Networking** | Multi-CDN · DNS · BGP · Load balancing · HTTP/3 (QUIC) |
 | **Video** | HLS / LL-HLS · WebRTC · DASH / CMAF · SRT · FFmpeg · Multi-DRM |
 | **AI for ops** | LLM agents · LangGraph · MCP · RAG |
 
