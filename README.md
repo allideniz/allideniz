@@ -1,5 +1,7 @@
 ### Hi, I'm Ali
 
+[![Website](https://img.shields.io/badge/Website-404ali.com-111111?logo=googlechrome&logoColor=white)](https://404ali.com)
+[![Email](https://img.shields.io/badge/Email-hi%40404ali.com-EA4335?logo=maildotru&logoColor=white)](mailto:hi@404ali.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-allideniz-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/allideniz)
 ![Location](https://img.shields.io/badge/Based_in-Dublin-169B62)
 ![Role](https://img.shields.io/badge/Role-Site_Reliability_Engineer-24292F)
@@ -33,4 +35,4 @@ I run incident command, design alerting that on-call can trust, and build infras
 
 ### Find me
 
-[LinkedIn](https://www.linkedin.com/in/allideniz)
+[404ali.com](https://404ali.com) · [hi@404ali.com](mailto:hi@404ali.com) · [LinkedIn](https://www.linkedin.com/in/allideniz)
